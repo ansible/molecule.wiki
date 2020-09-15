@@ -4,16 +4,16 @@ Welcome to the molecule wiki!
 
 ## Actively maintained
 
-* molecule: ![tox](https://github.com/ansible-community/molecule/workflows/tox/badge.svg?event=schedule)
-* docker: ![tox](https://github.com/ansible-community/molecule-docker/workflows/tox/badge.svg?event=schedule)
-* podman: ![tox](https://github.com/ansible-community/molecule-podman/workflows/tox/badge.svg?event=schedule)
-* azure: ![tox](https://github.com/ansible-community/molecule-azure/workflows/tox/badge.svg?event=schedule)
-* openstack ![tox](https://github.com/ansible-community/molecule-openstack/workflows/tox/badge.svg?event=schedule)
-* ec2 ![tox](https://github.com/ansible-community/molecule-ec2/workflows/tox/badge.svg?event=schedule)
-* gce ![tox](https://github.com/ansible-community/molecule-gce/workflows/tox/badge.svg?event=schedule)
-* vagrant ![tox](https://github.com/ansible-community/molecule-vagrant/workflows/tox/badge.svg?event=schedule)
-* pytest-molecule ![tox](https://github.com/ansible-community/pytest-molecule/workflows/tox/badge.svg?event=schedule)
-* tox-ansible ![tox](https://github.com/ansible-community/tox-ansible/workflows/tox/badge.svg?event=schedule)
+* molecule: [![tox](https://github.com/ansible-community/molecule/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/molecule/actions)
+* docker: [![tox](https://github.com/ansible-community/molecule-docker/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/molecule-docker/actions)
+* podman: [![tox](https://github.com/ansible-community/molecule-podman/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/molecule/actions)
+* azure: [![tox](https://github.com/ansible-community/molecule-azure/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/molecule/actions)
+* openstack [![tox](https://github.com/ansible-community/molecule-openstack/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/molecule-openstack/actions)
+* ec2 [![tox](https://github.com/ansible-community/molecule-ec2/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/molecule-ec2/actions)
+* gce [![tox](https://github.com/ansible-community/molecule-gce/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/molecule-gce/actions)
+* vagrant [![tox](https://github.com/ansible-community/molecule-vagrant/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/molecule-vagrant/actions)
+* pytest-molecule [![tox](https://github.com/ansible-community/pytest-molecule/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/pytest-molecule/actions)
+* tox-ansible [![tox](https://github.com/ansible-community/tox-ansible/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/tox-ansible/actions)
 
 ## Unmaintained (or less active)
 * libvirt ![tox](https://github.com/ansible-community/molecule-libvirt/workflows/tox/badge.svg?event=schedule)
