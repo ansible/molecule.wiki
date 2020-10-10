@@ -14,6 +14,9 @@ Welcome to the molecule wiki!
 * vagrant [![tox](https://github.com/ansible-community/molecule-vagrant/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/molecule-vagrant/actions)
 * pytest-molecule [![tox](https://github.com/ansible-community/pytest-molecule/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/pytest-molecule/actions)
 * tox-ansible [![tox](https://github.com/ansible-community/tox-ansible/workflows/tox/badge.svg?event=schedule)](https://github.com/ansible-community/tox-ansible/actions)
+
+* community.molecule collection ![tox](https://github.com/ansible-community/molecule/workflows/tox/badge.svg?event=schedule)
+
 * hetznercloud [![Drone CI-CD](https://drone.autonomic.zone/api/badges/autonomic-cooperative/molecule-hetznercloud/status.svg)](https://drone.autonomic.zone/autonomic-cooperative/molecule-hetznercloud)
 
 ## Unmaintained (or less active)
